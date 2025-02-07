@@ -10,14 +10,14 @@
     - can find past backlogs on CMPUT301 GitHub to see what it should look like
     - was done in part 1 (just the story notes copied to the project board)
     - refine the stories:
-          - include a Title (just the story code)
-          - Key deliverables (acceptance criteria
+       - include a Title (just the story code)
+          - Key deliverables (acceptance criteria)
                - should be a list of what is needed (frontend and backend)
-          - assign people on what stories they're gonna do
-          - show risk level
-               - based on order of importance of the feature (i.e. how many other stories require this to be completed)
-               - low, medium, high
-               - this is up to the team to decide
+               - assign people on what stories they're gonna do
+               - show risk level
+                  - based on order of importance of the feature (i.e. how many other stories require this to be completed)
+                  - low, medium, high
+                  - this is up to the team to decide
     - have checkpoints:
          - what we need to get done by this date/time-period
          - use story points and checkpoints labels on the issue
@@ -55,9 +55,10 @@
          - will lose marks if:
              - If the collaborator does not work with the class it's listed in
 ***
-4. Keeping everything on GitHub
+4. Keeping everything on GitHub 
     - any additional documents made (like on Docs, Figma, etc.) must be included on GitHub
     - not as external links but as the actual files so that they are accessed within GitHub
 ***
+Additional Information
 part 3 of the project will cover TA feedback
 online meeting on Sunday, Feb 9th
