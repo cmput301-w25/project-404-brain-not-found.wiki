@@ -179,6 +179,27 @@
     </tr>
 </table>
 
+<table>
+    <tr>
+        <th colspan="2">UserController</th>
+    </tr>
+    <tr>
+        <th>Responsibilities</th>
+        <th>Collaborators</th>
+    </tr>
+    <tr>
+        <td>Manager user's followers and following</td>
+        <td>User</td>
+    </tr>
+    <tr>
+        <td>Manage incoming and outgoing follow requests</td>
+        <td>DatabaseService</td>
+    </tr>
+    <tr>
+        <td>Handle people search</td>
+        <td></td>
+    </tr>
+</table>
 
 <table>
     <tr>
