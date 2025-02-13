@@ -63,11 +63,15 @@
     </tr>
     <tr>
         <td>Execute queries in the firebase with proper exception handling</td>
-        <td></td>
+        <td>Mood</td>
     </tr>
     <tr>
         <td>Write and read information from the database as requested by the rest of the application</td>
+        <td>User</td>
+    </tr>
+    <tr>
         <td></td>
+        <td>MoodFilterState</td>
     </tr>
 </table>
 
@@ -85,7 +89,11 @@
     </tr>
     <tr>
         <td>Sync with the database when connection is available</td>
+        <td>Mood</td>
+    </tr>
+    <tr>
         <td></td>
+        <td>User</td>
     </tr>
 </table>
 
@@ -100,5 +108,65 @@
     <tr>
         <td>Display mood event locations on a map</td>
         <td>Mood</td>
+    </tr>
+</table>
+
+<table>
+    <tr>
+        <th colspan="2">MoodHistoryController</th>
+    </tr>
+    <tr>
+        <th>Responsibilities</th>
+        <th>Collaborators</th>
+    </tr>
+    <tr>
+        <td>Load user's mood history list</td>
+        <td>Mood</td>
+    </tr>
+    <tr>
+        <td>Handle addition, editing, and deleting of moods with the database</td>
+        <td>User</td>
+    </tr>
+    <tr>
+        <td>Handle filtering of user's mood history list</td>
+        <td>MoodFilterState</td>
+    </tr>
+    <tr>
+        <td>Handle map generation of filtered mood events</td>
+        <td>MoodMap</td>
+    </tr>
+    <tr>
+        <td></td>
+        <td>DatabaseService</td>
+    </tr>
+</table>
+
+<table>
+    <tr>
+        <th colspan="2">MoodHistoryController</th>
+    </tr>
+    <tr>
+        <th>Responsibilities</th>
+        <th>Collaborators</th>
+    </tr>
+    <tr>
+        <td>Load user's mood following list</td>
+        <td>Mood</td>
+    </tr>
+    <tr>
+        <td>Handle filtering of user's mood following list</td>
+        <td>User</td>
+    </tr>
+    <tr>
+        <td>Handle map generation of filtered mood events</td>
+        <td>MoodFilterState</td>
+    </tr>
+    <tr>
+        <td></td>
+        <td>MoodMap</td>
+    </tr>
+    <tr>
+        <td></td>
+        <td>DatabaseService</td>
     </tr>
 </table>
