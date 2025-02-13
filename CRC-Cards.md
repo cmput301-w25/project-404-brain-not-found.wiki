@@ -12,6 +12,14 @@
     </tr>
     <tr>
         <td>Store the owner of the mood event</td>
+        <td>DatabaseService</td>
+    </tr>
+    <tr>
+        <td>Create mood posts based on user input</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>Add new user posts to database</td>
         <td></td>
     </tr>
 </table>
@@ -26,7 +34,7 @@
     </tr>
     <tr>
         <td>Store filter options that the user picked</td>
-        <td></td>
+        <td>DatabaseService</td>
     </tr>
     <tr>
         <td>Interact with the database queries to obtain filtered mood events</td>
@@ -44,7 +52,7 @@
     </tr>
     <tr>
         <td>Store username</td>
-        <td></td>
+        <td>DatabaseService</td>
     </tr>
     <tr>
         <td>Store basic profile info</td>
