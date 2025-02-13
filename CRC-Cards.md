@@ -18,6 +18,24 @@
 
 <table>
     <tr>
+        <th colspan="2">MoodFilterState</th>
+    </tr>
+    <tr>
+        <th>Responsibilities</th>
+        <th>Collaborators</th>
+    </tr>
+    <tr>
+        <td>Store filter options that the user picked</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>Interact with the database queries to obtain filtered mood events</td>
+        <td></td>
+    </tr>
+</table>
+
+<table>
+    <tr>
         <th colspan="2">User</th>
     </tr>
     <tr>
@@ -34,23 +52,6 @@
     </tr>
 </table>
 
-<table>
-    <tr>
-        <th colspan="2">MoodFilterState</th>
-    </tr>
-    <tr>
-        <th>Responsibilities</th>
-        <th>Collaborators</th>
-    </tr>
-    <tr>
-        <td>Store filter options that the user picked</td>
-        <td>DatabaseService</td>
-    </tr>
-    <tr>
-        <td>Interact with the database queries to obtain filtered mood events</td>
-        <td></td>
-    </tr>
-</table>
 
 <table>
     <tr>
@@ -62,14 +63,28 @@
     </tr>
     <tr>
         <td>Execute queries in the firebase with proper exception handling</td>
-        <td>MoodFilterState</td>
+        <td></td>
     </tr>
     <tr>
         <td>Write and read information from the database as requested by the rest of the application</td>
-        <td>Mood</td>
+        <td></td>
+    </tr>
+</table>
+
+<table>
+    <tr>
+        <th colspan="2">OfflineDatabaseService</th>
     </tr>
     <tr>
+        <th>Responsibilities</th>
+        <th>Collaborators</th>
+    </tr>
+    <tr>
+        <td>Store information locally until phone gets connectivity</td>
+        <td>DatabaseService</td>
+    </tr>
+    <tr>
+        <td>Sync with the database when connection is available</td>
         <td></td>
-        <td>User</td>
     </tr>
 </table>
