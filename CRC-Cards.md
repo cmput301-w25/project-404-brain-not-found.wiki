@@ -143,7 +143,7 @@
 
 <table>
     <tr>
-        <th colspan="2">MoodHistoryController</th>
+        <th colspan="2">MoodFollowingController</th>
     </tr>
     <tr>
         <th>Responsibilities</th>
