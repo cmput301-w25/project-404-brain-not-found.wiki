@@ -88,3 +88,17 @@
         <td></td>
     </tr>
 </table>
+
+<table>
+    <tr>
+        <th colspan="2">MoodMap</th>
+    </tr>
+    <tr>
+        <th>Responsibilities</th>
+        <th>Collaborators</th>
+    </tr>
+    <tr>
+        <td>Display mood event locations on a map</td>
+        <td>Mood</td>
+    </tr>
+</table>
