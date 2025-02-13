@@ -178,3 +178,22 @@
         <td>DatabaseService</td>
     </tr>
 </table>
+
+
+<table>
+    <tr>
+        <th colspan="2">MoodPhotoHandler</th>
+    </tr>
+    <tr>
+        <th>Responsibilities</th>
+        <th>Collaborators</th>
+    </tr>
+    <tr>
+        <td>Store and manage photos attached to mood events</td>
+        <td>Mood</td>
+    </tr>
+    <tr>
+        <td>Ensure image size does not exceed 65536 bytes </td>
+        <td>DatabaseService </td>
+    </tr>
+</table>
