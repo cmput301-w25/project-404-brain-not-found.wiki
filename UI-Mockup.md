@@ -1,5 +1,5 @@
 UI Mockup PDF file (for better quality):
 
-[ui_mockup.pdf](https://github.com/user-attachments/files/18794941/ui_mockup.pdf)
+[ui_mockup.pdf](https://github.com/user-attachments/files/18794959/ui_mockup.pdf)
 
-![uimockup](https://github.com/user-attachments/assets/15052ce9-6753-450c-9f4b-aec4b53edd1f)
+![ui_mockup_img](https://github.com/user-attachments/assets/196443d8-2c68-4aec-a604-ea4bec129c7d)
