@@ -19,3 +19,7 @@
 **Additional Team Meetings**
 
 - [Project Part 2 Discussion](https://github.com/cmput301-w25/project-404-brain-not-found/wiki/Project-part-2-meeting-notes)
+
+**Sprint Plans**
+
+- [Sprint 1](https://github.com/cmput301-w25/project-404-brain-not-found/wiki/Sprint-1-Plan)
