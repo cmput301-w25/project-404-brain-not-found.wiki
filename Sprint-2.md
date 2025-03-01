@@ -1,0 +1,9 @@
+Labeeba: 1.05 and 1.06
+
+Kashish and Harneet: 1.05
+
+Kelsey: UI 
+
+Brayden: 2.01 + UML
+
+Daniil: Part 2 feedback + 2.03
