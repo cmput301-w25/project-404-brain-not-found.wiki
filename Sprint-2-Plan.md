@@ -1,11 +1,11 @@
 Due Thursday, Mar. 6 23:59 PM
 
-Labeeba: 1.05 and 1.06
+Labeeba: US 01.05 and US 01.06
 
-Kashish and Harneet: 4.01 + 1.04(Finished)
+Kashish and Harneet: US 04.01 + US 01.04(Finished)
 
 Kelsey: UI 
 
-Brayden: 2.01 + UML
+Brayden: US 02.01 + UML
 
-Daniil: Part 2 feedback + 2.03
+Daniil: Part 2 feedback + US 02.03
