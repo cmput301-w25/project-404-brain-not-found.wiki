@@ -1,4 +1,4 @@
-Due Thursday, Mar. 6
+Due Thursday, Mar. 6 23:59 PM
 
 Labeeba: 1.05 and 1.06
 
