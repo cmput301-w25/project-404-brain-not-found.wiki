@@ -3,4 +3,4 @@ UI Mockup PDF file (for better quality):
 [ui_mockup.pdf](https://github.com/user-attachments/files/18794959/ui_mockup.pdf)
 
 UI Mockup image:
-![ui_mockup_img](https://github.com/user-attachments/assets/196443d8-2c68-4aec-a604-ea4bec129c7d)
+![UImockup](https://github.com/user-attachments/assets/55804908-9cbc-4f03-a15e-6469a7b8c2d6)
