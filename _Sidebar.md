@@ -6,8 +6,9 @@
 
 - [CRC Cards](https://github.com/cmput301-w25/project-404-brain-not-found/wiki/CRC-Cards)
 - [UI Mockup](https://github.com/cmput301-w25/project-404-brain-not-found/wiki/UI-Mockup)
+- [UML Diagrams](https://github.com/cmput301-w25/project-404-brain-not-found/wiki/UML-Diagram)
 - [Storyboard Sequences](https://github.com/cmput301-w25/project-404-brain-not-found/wiki/Storyboard-Sequences)
-<!-- later add a link to the UI mockup on the repo -->
+
 
 **Thursday Team Meetings**
 
