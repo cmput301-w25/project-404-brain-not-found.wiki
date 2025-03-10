@@ -6,6 +6,6 @@ Kashish and Harneet: `US 04.01.01` + `US 01.04.01`(Finished)
 
 Kelsey: UI 
 
-Brayden: `US 02.01.01` + UML
+Brayden: `US 02.01.01` + UML (Finished)
 
 Daniil: Part 2 feedback + `US 02.03.01`
