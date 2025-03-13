@@ -28,3 +28,4 @@
 - [Sprint 1](https://github.com/cmput301-w25/project-404-brain-not-found/wiki/Sprint-1-Plan)
 - [Sprint 2](https://github.com/cmput301-w25/project-404-brain-not-found/wiki/Sprint-2-Plan)
 - [Sprint 3](https://github.com/cmput301-w25/project-404-brain-not-found/wiki/Sprint-plan-3)
+- [Sprint 4](https://github.com/cmput301-w25/project-404-brain-not-found/wiki/Sprint-Plan-4)
