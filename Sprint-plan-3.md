@@ -4,8 +4,8 @@ Labeeba: Comments/javadocs (Finished)
 
 Kashish and Harneet: `US 04.01.01` + `US 01.04.01`(Finished)
 
-Kelsey: UI tests (Finished)
+Kelsey: UI tests
 
 Brayden: update UML (Finished)
 
-Daniil: Unit tests (Finished)
+Daniil: Unit tests
