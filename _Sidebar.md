@@ -17,6 +17,7 @@
 - [Meeting 3](https://github.com/cmput301-w25/project-404-brain-not-found/wiki/Meeting-3)
 - [Meeting 4](https://github.com/cmput301-w25/project-404-brain-not-found/wiki/Meeting-4)
 - [Meeting 5](https://github.com/cmput301-w25/project-404-brain-not-found/wiki/Meeting-5)
+- [Meeting 6](https://github.com/cmput301-w25/project-404-brain-not-found/wiki/Meeting-6)
 <!-- later add links to following Thursday meetings -->
 
 **Additional Team Meetings**
