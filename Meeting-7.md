@@ -1,4 +1,4 @@
-MEETING & - MAR. 27. 2025
+MEETING 7 - MAR. 27. 2025
 
 Going over status of all user stories and a practice demo for next Thursday.
 
