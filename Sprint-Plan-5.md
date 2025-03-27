@@ -4,4 +4,4 @@ Due March 27, 2025 23:59 PM
 - Kelsey - wow factor (comment mentions)
 - Daniil - Finish geolocation, offline sync, private and public moods `US 01.07.01`, `US 07.01.01`
 - Labeeba - mood expansion fixes 
-- Brayden - UML diagram
+- Brayden - UML diagram and documentation
