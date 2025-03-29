@@ -1,14 +1,12 @@
-## UML for Moodster
+# UML for Moodster
 
-> [!NOTE]
-> Since this is still in development, the diagram is subject to change
+## Links for better quality
+- [UML diagram](https://drive.google.com/file/d/1GhniuajtZjWPxnWby81NPNjE9OJCCW_c/view?usp=sharing)
+- [UML class list](https://drive.google.com/file/d/1qX10ikKOo-obetoUUJrMO2FxvRjhuNvx/view?usp=sharing)
+- [draw.io page](https://drive.google.com/file/d/1a0AQ23nJQPB7SWEbJ_g96XqxzU0hl9no/view?usp=sharing)
 
-### Links for better quality
-- [UML diagram](https://drive.google.com/file/d/10vJCdnAgUPGyQrB9NT7OdX2mp4ABt2QK/view?usp=sharing)
-- [UML class list](https://drive.google.com/file/d/19LJiN7T_9Sdwysz8PUwLR1v98HoiaD0-/view?usp=sharing)
-
-
-### Images
-![UML diagram image](https://github.com/user-attachments/assets/2b887638-66fc-4ce7-a96d-f4dc97df71fd)
-![UML class list image](https://github.com/user-attachments/assets/fcf4ea55-3eb3-40b3-9f76-1e29999c57a1)
-
+## Images
+### UML Diagram:
+![CMPUT301-project-UML-Class-Diagram_v2 0](https://github.com/user-attachments/assets/54b2bc93-d86d-4e76-b9d9-48e89840f7a4)
+### Class List:
+![CMPUT301-project-UML-Class List](https://github.com/user-attachments/assets/52d0499d-73d5-4859-86d8-807b34c10938)
