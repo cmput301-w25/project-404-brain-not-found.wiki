@@ -24,6 +24,7 @@
 **Additional Team Meetings**
 
 - [Project Part 2 Discussion](https://github.com/cmput301-w25/project-404-brain-not-found/wiki/Project-part-2-meeting-notes)
+- [Final/Rehearsal Meeting](https://github.com/cmput301-w25/project-404-brain-not-found/wiki/Final-meeting-before-lab-demo)
 
 **Sprint Plans**
 
